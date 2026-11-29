@@ -2,8 +2,8 @@ Day	Topics to learn	Practical assignment
 1	Python data types, lists, tuples, sets, dictionaries, loops	Build a transaction data processor  --- done
 2	Functions, OOP, modules, exceptions	Build reusable Python functions  							--- done
 3	File handling, CSV, JSON, XML, APIs, requests	Extract data from a public API  				--- done
-4	Pandas, NumPy, missing values, duplicates, data cleaning	Clean 100,000 transaction records
-5	SQL joins, CTEs, subqueries, window functions	Solve 25 advanced SQL problems
+4	Pandas, NumPy, missing values, duplicates, data cleaning	Clean 100,000 transaction records	--- done
+5	SQL joins, CTEs, subqueries, window functions	Solve 25 advanced SQL problems					--- done
 6	Indexes, query plans, transactions, ACID	Optimize slow SQL queries
 7	Data modelling, normalization, star schema, SCD	Design a payment database
 
