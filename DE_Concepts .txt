@@ -4,14 +4,14 @@ Day	Topics to learn	Practical assignment
 3	File handling, CSV, JSON, XML, APIs, requests	Extract data from a public API  				--- done
 4	Pandas, NumPy, missing values, duplicates, data cleaning	Clean 100,000 transaction records	--- done
 5	SQL joins, CTEs, subqueries, window functions	Solve 25 advanced SQL problems					--- done
-6	Indexes, query plans, transactions, ACID	Optimize slow SQL queries
-7	Data modelling, normalization, star schema, SCD	Design a payment database
+6	Indexes, query plans, transactions, ACID	Optimize slow SQL queries							--- done
+7	Data modelling, normalization, star schema, SCD	Design a payment database						--- done
 
 Day	Topics to learn	Practical assignment
-8	Big Data concepts, distributed computing, Hadoop ecosystem	Design a distributed data processing architecture
-9	Spark architecture, driver, executors, cluster manager	Run your first Spark application
-10	PySpark DataFrames, schemas, transformations, actions	Process transaction datasets
-11	Spark joins, aggregations, window functions	Calculate transaction success rates
+8	Big Data concepts, distributed computing, Hadoop ecosystem	Design a distributed data processing architecture	--- done
+9	Spark architecture, driver, executors, cluster manager	Run your first Spark application						--- done
+10	PySpark DataFrames, schemas, transformations, actions	Process transaction datasets							--- done
+11	Spark joins, aggregations, window functions	Calculate transaction success rates									--- done
 12	Partitions, shuffles, caching, broadcast joins	Optimize a Spark job
 13	Parquet, partitioned data, Delta Lake	Store cleaned data in Parquet/Delta format
 14	Data lake, warehouse, lakehouse, medallion architecture	Create Bronze, Silver and Gold layers
@@ -35,3 +35,14 @@ Day	Topics to learn	Practical assignment
 28	Integrate Python, SQL, Spark, S3 and Airflow	Complete your end-to-end pipeline
 29	Senior-level system design and scenario interviews	Conduct a technical mock interview
 30	Project documentation, GitHub, resume and applications	Publish portfolio and prepare applications
+
+
+
+
+
+
+
+
+
+
+
